@@ -1,0 +1,167 @@
+/* --- CORE THEME --- */
+body.visbank-bg {
+    background: #0e0e0e;
+    color: #ffffff !important; /* texto branco puro */
+    font-family: 'DM Sans', sans-serif;
+}
+
+* {
+    color: #ffffff !important; /* Força todas as letras brancas */
+}
+
+.gold {
+    color: #C9A84E !important;
+}
+
+/* Botões */
+.btn-gold {
+    background: #C9A84E;
+    color: #000 !important;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.btn-outline-gold {
+    border: 1px solid #C9A84E;
+    color: #C9A84E !important;
+}
+
+.btn-outline-gold:hover {
+    background: #C9A84E;
+    color: #000 !important;
+}
+
+/* botões escuros */
+.btn-outline-dark {
+    border: 1px solid #333 !important;
+    color: #fff !important;
+}
+
+.btn-outline-dark:hover {
+    background: #333 !important;
+    color: #fff !important;
+}
+
+.btn-dark-outline {
+    background: none;
+    border: 1px solid #444;
+    color: #ffffff !important;
+}
+
+.btn-dark-outline:hover {
+    background: #444;
+}
+
+/* Cards */
+.card-dark {
+    background: #131313;
+    border: 1px solid #1f1f1f;
+    border-radius: 14px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.bg-darker {
+    background: #1a1a1a !important;
+}
+
+/* Tipografia */
+.brand-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #ffffff !important;
+}
+
+.brand-sub {
+    color: #ffffff !important;
+    opacity: 0.85;
+    font-size: 0.85rem;
+}
+
+/* Texto secundário */
+.text-muted,
+.text-muted small {
+    color: #eaeaea !important; /* clareado */
+    opacity: 0.9;
+}
+
+/* Avatar */
+.avatar {
+    width: 42px;
+    height: 42px;
+    background: #222;
+    color: #C9A84E !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.avatar-xl {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #222;
+    color: #C9A84E !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 1.3rem;
+}
+
+/* Campo de busca */
+.form-control-dark {
+    background: #1a1a1a;
+    color: #fff !important;
+    border: 1px solid #333;
+}
+
+.form-control-dark::placeholder {
+    color: #dddddd !important;
+}
+
+/* Badge tema */
+.theme-badge {
+    background: #C9A84E;
+    color: #000 !important;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 700;
+}
+
+/* Toggles */
+.toggle-dark:checked {
+    background-color: #C9A84E;
+    border-color: #C9A84E;
+}
+
+/* Bordas */
+.border-secondary {
+    border-color: #2d2d2d !important;
+}
+
+.border-dark {
+    border-color: #1a1a1a !important;
+}
+
+/* Footer */
+footer {
+    color: #ffffff !important;
+    opacity: 0.6;
+}
+
+/* Logo */
+.logo-mark {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    background: #C9A84E;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    color: #000 !important;
+    font-family: 'Playfair Display', serif;
+}
